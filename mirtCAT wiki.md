@@ -10,7 +10,7 @@ generated using R markdown via the `knitr` package and hosted on Github.
 - [Customizing a small number of GUI elements](http://philchalmers.github.io/mirtCAT/html/customizeGUI.html). Customize elements such as the title page, authors list, last page, include graphical
   item stems, etc, and include a pre-CAT section to collect information prior to beginning the CAT 
 - [MCAT example](http://philchalmers.github.io/mirtCAT/html/multidim-exampleGUI.html). Define two factor
- MCAT using Drule selection and terminating when $SE(\hat{\theta}) < .3$ OR 50 items have been 
+ MCAT using Drule selection and terminating when *SE(theta) < .3* OR 50 items have been 
  administered
 
 ## Offline Examples (no GUI)
