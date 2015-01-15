@@ -21,6 +21,11 @@ generated using R markdown via the `knitr` package and hosted on Github.
   multidimensional CAT using predefined CAT parameters with dichotomous data
 - [MCAT example with graded response model](http://philchalmers.github.io/mirtCAT/html/run-offline-graded.html). Run with Kullback-Leiber information and ML estimation
 
+## Simulation examples
+
+- [Unidimensional 4PL model](http://philchalmers.github.io/mirtCAT/html/sim-unidimensional.html).
+  Run a Monte Carlo simulation for a unidimensional CAT
+
 ### User contributions
 
 If you would like to contribute your own to the collection then feel free to send along your 
