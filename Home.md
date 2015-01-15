@@ -23,7 +23,7 @@ generated using R markdown via the `knitr` package and hosted on Github.
 
 ## Simulation examples
 
-- [Unidimensional 4PL model](http://philchalmers.github.io/mirtCAT/html/sim-unidimensional.html).
+- [Unidimensional 3PL model](http://philchalmers.github.io/mirtCAT/html/sim-unidimensional.html).
   Run a Monte Carlo simulation for a unidimensional CAT
 
 ### User contributions
