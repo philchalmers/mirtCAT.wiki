@@ -1,5 +1,5 @@
 The following contains a list of links to various HTML vignettes with the `mirtCAT` package, 
-generated using R markdown via the `knitr` package and hosted on Github.  
+generated using R markdown via the `knitr` package and hosted on Github. For more details on using the `mirt` package, visit the [mirt wiki](https://github.com/philchalmers/mirt/wiki). 
 
 ## Generating GUI Examples
 
