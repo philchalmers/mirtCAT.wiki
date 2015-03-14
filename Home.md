@@ -13,6 +13,10 @@ generated using R markdown via the `knitr` package and hosted on Github. For mor
  MCAT using Drule selection and terminating when *SE(theta) < .3* OR 50 items have been 
  administered
 
+## Public hosting
+
+- [Hosting a survey on shinyApps.io](http://philchalmers.github.io/mirtCAT/html/shinyApps.html). One potential way to host public surveys is with the shinyApps.io project, and this example stores the results to a local Dropbox folder as `.rdata` files
+
 ## Offline Examples (no GUI)
 
 - [Define population IRT parameters](http://philchalmers.github.io/mirtCAT/html/run-offline.html).
