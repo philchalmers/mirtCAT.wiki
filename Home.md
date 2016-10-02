@@ -30,6 +30,8 @@ generated using R markdown via the `knitr` package and hosted on Github. For mor
 
 - [Unidimensional 3PL model](http://philchalmers.github.io/mirtCAT/html/sim-unidimensional.html).
   Run a Monte Carlo simulation for a unidimensional CAT
+- [Unidimensional 3PL model with customized item selection for different age groups](http://philchalmers.github.io/mirtCAT/html/sim-unidimensional_custom.html).
+  Run a Monte Carlo simulation for a unidimensional CAT using the `customNextItem()` and `person_properties` inputs for different age groups
 
 ### User contributions
 
