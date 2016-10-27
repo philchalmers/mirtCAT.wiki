@@ -25,6 +25,7 @@ generated using R markdown via the `knitr` package and hosted on Github. For mor
   multidimensional CAT using predefined CAT parameters with dichotomous data
 - [MCAT example with graded response model](http://philchalmers.github.io/mirtCAT/html/run-offline-graded.html). Run with Kullback-Leiber information and ML estimation
 - [MCAT with multi-unidimensional test structure](http://philchalmers.github.io/mirtCAT/html/multidim-example2.html). Defines an MCAT structure where items are administered in unidimensional packets rather than allowing for freely selecting items from the complete item bank. Makes use of the `customNextItem()` input.
+- [Shadow CAT](http://philchalmers.github.io/mirtCAT/html/run-offline-shadow.html). Demonstrates how to construct a Shadow CAT design (a.k.a., an adaptive test with an optimal selection criteria, but with a potentially large number of item selection constraints) 
 
 ## Simulation examples
 
