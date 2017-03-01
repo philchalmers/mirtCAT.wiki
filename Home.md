@@ -15,6 +15,7 @@ generated using R markdown via the `knitr` package and hosted on Github. For mor
 
 ## Public hosting
 
+- [Hosting applications on personal server](http://philchalmers.github.io/mirtCAT/server-setup.html). Instructions on how to setup a personal server with Ubuntu to host `mirtCAT` applications. 
 - [Hosting a survey on shinyApps.io](http://philchalmers.github.io/mirtCAT/html/shinyApps.html). One potential way to host public surveys is with the shinyApps.io project, and this example stores the results to a local Dropbox folder as `.rdata` files
 
 ## Offline Examples (no GUI)
