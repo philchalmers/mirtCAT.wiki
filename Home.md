@@ -1,11 +1,20 @@
 The following contains a list of links to various HTML vignettes with the `mirtCAT` package, 
 generated using R markdown via the `knitr` package and hosted on Github. For more details on using the `mirt` package, visit the [mirt wiki](https://github.com/philchalmers/mirt/wiki). 
 
+## Workshop in Jena, 2017
+
+The following workshop presentation files will likely be useful to understand some of the features presented in the [mirtCAT JSS publication](https://www.jstatsoft.org/article/view/v071i05) as well as some of the newer features that were not present in that article (e.g., optimal test designs, shadowCATs, customised item selection methods, test/person information components, DOGS, etc). 
+
+- [Workshop slides](http://philchalmers.github.io/mirtCAT/jena-workshop/mirtCAT-Workshop-2017.pdf)
+- [Examples.zip](http://philchalmers.github.io/mirtCAT/jena-workshop/Examples.zip)
+- [Exercises.zip](http://philchalmers.github.io/mirtCAT/jena-workshop/Exercises.zip)
+- [Exercises-with-answers.zip](http://philchalmers.github.io/mirtCAT/jena-workshop/Exercises-evaluated.zip)
+
 ## Generating GUI Examples
 
 - [Simple Survey](http://philchalmers.github.io/mirtCAT/html/simple_survey.html). Define a survey
   with only 3 Likert-type items, without any scoring/CAT definitions
-- [Unidimensional CAT](http://philchalmers.github.io/mirtCAT/html/unidim-exampleGUI.html). A unidimensional CAT session using Maximum Information as the selction
+- [Unidimensional CAT](http://philchalmers.github.io/mirtCAT/html/unidim-exampleGUI.html). A unidimensional CAT session using Maximum Information as the selection
   criteria with EAP estimation 
 - [Customizing a small number of GUI elements](http://philchalmers.github.io/mirtCAT/html/customizeGUI.html). Customize elements such as the title page, authors list, last page, include graphical
   item stems, etc, and include a pre-CAT section to collect information prior to beginning the CAT 
