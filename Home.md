@@ -43,9 +43,3 @@ The following workshop presentation files will likely be useful to understand so
   Run a Monte Carlo simulation for a unidimensional CAT
 - [Customized item selection for different age groups](http://philchalmers.github.io/mirtCAT/html/sim-unidimensional_custom.html).
   Run a Monte Carlo simulation for a unidimensional CAT using the `customNextItem()` and `person_properties` inputs for different age groups
-
-### User contributions
-
-If you would like to contribute your own to the collection then feel free to send along your 
-source file (`.Rmd`) to `rphilip.chalmers@gmail.com` and I'll add it to the appropriate package 
-locations on Github. 
