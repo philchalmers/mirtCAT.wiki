@@ -6,8 +6,8 @@ generated using R markdown via the `knitr` package and hosted on Github. For mor
 The following workshop presentation files will likely be useful to understand some of the features presented in the mirtCAT JSS publication ([Chalmers, R. P. (2016). Generating Adaptive and Non-Adaptive Test Interfaces for Multidimensional Item Response Theory Applications. Journal of Statistical Software, 71, 1-38](https://www.jstatsoft.org/article/view/v071i05)) as well as some of the newer features that were not present in that article (e.g., optimal test designs, shadowCATs, customised item selection methods, test/person information components, DOGS, etc). 
 
 - [Workshop slides](http://philchalmers.github.io/mirtCAT/jena-workshop/mirtCAT-Workshop-2017.pdf)
-- [Examples](https://github.com/philchalmers/mirtCAT/blob/gh-pages/jena-workshop/Examples.zip)
-- Exercise questions [without](https://github.com/philchalmers/mirtCAT/blob/gh-pages/jena-workshop/Exercises.zip) and [with answers](https://github.com/philchalmers/mirtCAT/blob/gh-pages/jena-workshop/Exercises-evaluated.zip)
+- [Examples](https://github.com/philchalmers/mirtCAT/raw/gh-pages/jena-workshop/Examples.zip)
+- Exercise questions [without](https://github.com/philchalmers/mirtCAT/raw/gh-pages/jena-workshop/Exercises.zip) and [with answers](https://github.com/philchalmers/mirtCAT/raw/gh-pages/jena-workshop/Exercises-evaluated.zip)
 
 ## Generating GUI Examples
 
